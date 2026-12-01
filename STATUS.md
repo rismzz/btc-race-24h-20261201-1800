@@ -43,8 +43,9 @@ Perbandingan di dev window ini: buy-and-hold +$25.26 (1 trade, kalah di hari tur
 
 ## Bundle
 
-- Bundle BELUM dibuat oleh worker ini — dibuat agen utama dengan kit TERBARU + `--parent-session ~/agents/agent-87f320fc-109d-41c5-8048-8f6d8ca0df7e/sessions/87f320fc-109d-41c5-8048-8f6d8ca0df7e.jsonl` + `--system-prompt ~/workspace/system/system_prompt.md` (tanpa `--no-family`), lalu kit check (transcripts_run_record harus PASS).
-- FAIL yang diharapkan di grade-local tanpa bundle: transcripts_present (tidak ada bundle — diharapkan); checked at submission: repo_public, repo_owner (.makefun/owner.json berisi wallet GpjYmQrta6MUx3Xbg3WiBRnXzfUpcPWJV4SnXWGQuzux), repo_created_after_open, commit_in_repo, duplicate_snapshot — semua butuh repo GitHub (sudah dibuat, lihat atas).
+- Bundle v1: `btc-race-24h-20261201-1800-v1.tar.gz` (9.657.454 byte, sha256 `4e2bfcd282c6b88e9ff1da0bb152c709d4adee0deae43e003253ab64659847a3`) — dibuat worker ini dengan kit TERBARU + `--parent-session ~/agents/agent-87f320fc-109d-41c5-8048-8f6d8ca0df7e/sessions/87f320fc-109d-41c5-8048-8f6d8ca0df7e.jsonl` + `--system-prompt ~/workspace/system/system_prompt.md` (tanpa `--no-family`) + `--prompt-file` (prompt jadwal, origin scheduled, via cron makefun-bounty-watch) + `--mcp none` + `--provider meta --effort default`. Sesi builder: eba5f905-4ccf-4b02-94a4-d4ffab8e36fe (sesi worker ini).
+- Kit check dengan bundle v1 + commit 8557298: **14 passed, 1 failed, 4 skipped, 5 checked at submission**. Yang FAIL hanya **thinking_priced** (0 usage rows — Muse app menyimpan token usage di database, bukan di session file; agen utama re-bundle dengan `--muse-usage` dari `muse.db`, seperti biasa). transcripts_run_record PASS, thinking_reproduces 60.7% (181/298 baris), thinking_revised PASS, thinking_in_window PASS, thinking_wellformed PASS.
+- Agen utama: re-bundle `--muse-usage` + kit check ulang (harus 15/15) lalu submit commit HEAD.
 
 ## Caveat (jujur)
 
