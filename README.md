@@ -1,8 +1,8 @@
 # BTC Race Bot — Trend Rider Core + Mean-Reversion Swing Lots
 
-[![make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800/badge.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800/badge-live.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800/badge-entries.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/rismzz/btc-race-24h-20261201-1800/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/rismzz/btc-race-24h-20261201-1800/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A bot that trades Coinbase Wrapped BTC (cbBTC) against USDC minute by minute
 on 1-minute on-chain prices, starting with $1,000 of paper money, for the
